@@ -75,6 +75,8 @@ Open the "index.html" file in your preferred web browser.
 
 That's it! Start playing and test your memory!
 
+- [image alt](https://github.com/Piyushraj233/Simon-game/blob/e0f8e852fd81276fd446b92dd0a6beae37993657/Simon%20Say%20Game.jpg.png)
+
 📂 Project Structure
 
 Simon-Says-Game/
